@@ -41,7 +41,7 @@ header p{
     height: 400px;
     background-color: azure;
     border-radius: 10px;
-    overflow: hidden;
+    overflow: hidden; /*ajusta o tamanho da imagem para o tamanho do card */
     padding-bottom: 20px;   
          
 }
@@ -55,6 +55,8 @@ header p{
     font-family: Arial, Helvetica, sans-serif ;
     font-size: large;
     margin-left: 150px;
+    background-color: rgb(31, 150, 230);
+
 }
  .card h2{
     color: blue;
@@ -68,4 +70,14 @@ header p{
     
 }
 
+.card button:hover{
+    background-color: red;
+}
+footer{
+    background-color: azure;
+    text-align: center;
+    color: black;
+    padding: 20px;
+    font-size: 60px;
+}
       
